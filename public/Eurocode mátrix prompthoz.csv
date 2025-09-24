@@ -1,0 +1,47 @@
+1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;Specification
+Manufacturer Identification;;;;;;;;;;;;;;;
+9;9;;;;;;;;;;;;;;Individual except from 90's
+;;Model Code;;;;;;;;;;;;;
+;;9;9;;;;;;;;;;;;Unique Id per model per manufacturer
+;;;;Glass Type;;;;;;;;;;;
+;;;;A;;;;;;;;;;;elsõ
+;;;;;Glass Tint / Make Up;;;;;;;;;;
+;;;;;B;A;;;;;;;;;kék, akusztikus
+;;;;;B;B;;;;;;;;;kék, hõelnyelõs
+;;;;;B;L;;;;;;;;;kék
+;;;;;B;S;;;;;;;;;kék, szolár
+;;;;;B;Z;;;;;;;;;bronz
+;;;;;C;A;;;;;;;;;natúr, akusztikus
+;;;;;C;B;;;;;;;;;natúr, hõelnyelõs
+;;;;;C;C;;;;;;;;;szolár
+;;;;;C;D;;;;;;;;;szolár, akusztikus
+;;;;;C;K;;;;;;;;;szolár, fûthetõ
+;;;;;C;L;;;;;;;;;natúr
+;;;;;G;A;;;;;;;;;zöld, akusztikus
+;;;;;G;B;;;;;;;;;zöld, hõelnyelõs
+;;;;;G;C;;;;;;;;;zöld, hõelnyelõs, akusztikus
+;;;;;G;N;;;;;;;;;zöld
+;;;;;G;S;;;;;;;;;zöld, szolár
+;;;;;G;R;;;;;;;;;zöld, szolár, akusztikus
+;;;;;L;G;;;;;;;;;világoszöld
+;;;;;;;Top Tints;;;;;;;;
+;;;;;;;B;L;;;;;;;kék napvédõsáv
+;;;;;;;G;N;;;;;;;zöld napvédõsáv
+;;;;;;;G;Y;;;;;;;szürke napvédõsáv
+;;;;;;;L;G;;;;;;;világoszöld napvédõsáv
+;;;;;;;Characteristics (A till Z) starts from Position 8 except when top tint;;;;;;;;
+;;;;;;;A;;;;;;;;antenna
+;;;;;;;C;;;;;;;;kamera
+;;;;;;;E;;;;;;;;"""emergency box"""
+;;;;;;;F;;;;;;;;
+;;;;;;;G;;;;;;;;GPS antenna
+;;;;;;;H;;;;;;;;fûthetõ
+;;;;;;;J;;;;;;;;TV antenna
+;;;;;;;K;;;;;;;;fûtés a fólián keresztül
+;;;;;;;M;;;;;;;;szenzor (esõ és/vagy fény)
+;;;;;;;O;;;;;;;;páraszenzor
+;;;;;;;P;;;;;;;;kamera kihagyás
+;;;;;;;U;;;;;;;;Head Up Display
+;;;;;;;V;;;;;;;;alvázszám ablak
+;;;;;;;W;;;;;;;;keret (alsó sín)
+;;;;;;;Z;;;;;;;;kerettel
